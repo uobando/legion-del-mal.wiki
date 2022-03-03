@@ -1,3 +1,5 @@
 [Home](Home)
 
-[Información](Contact)
+[Información](About)
+
+[Contácto](Contact)
